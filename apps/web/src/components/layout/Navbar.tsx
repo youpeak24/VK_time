@@ -50,7 +50,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSearch }) => {
     { label: 'Craftsmanship', path: '/craftsmanship' },
     { label: 'Finder', path: '/watch-finder' },
     { label: 'About', path: '/about' },
+<<<<<<< HEAD
     { label: 'Invest', path: '/investment' },
+=======
+>>>>>>> origin/main
   ];
 
   return (

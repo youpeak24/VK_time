@@ -100,7 +100,10 @@ export const Footer: React.FC = () => {
           )}
 
           <div className="pt-2 text-xs space-y-1 text-graphite font-light">
+<<<<<<< HEAD
             <p><Link to="/investment" className="hover:text-gold">Investment Opportunity</Link></p>
+=======
+>>>>>>> origin/main
             <p><Link to="/contact" className="hover:text-gold">Concierge: concierge@vktime.com</Link></p>
             <p><a href="tel:+919087615708" className="hover:text-gold">Phone: +91 90876 15708</a></p>
             <p><Link to="/admin" className="text-[11px] text-silver hover:text-charcoal">Administration Access</Link></p>

@@ -488,11 +488,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+<<<<<<< HEAD
     <loc>https://vktime.in/investment</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
+=======
+>>>>>>> origin/main
     <loc>https://vktime.in/craftsmanship</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

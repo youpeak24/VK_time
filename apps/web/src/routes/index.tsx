@@ -23,7 +23,10 @@ const SizeGuidePage = lazy(() => import('../pages/SizeGuidePage').then((m) => ({
 const CraftsmanshipPage = lazy(() => import('../pages/CraftsmanshipPage').then((m) => ({ default: m.CraftsmanshipPage })));
 const JournalPage = lazy(() => import('../pages/JournalPage').then((m) => ({ default: m.JournalPage })));
 const JournalArticlePage = lazy(() => import('../pages/JournalArticlePage').then((m) => ({ default: m.JournalArticlePage })));
+<<<<<<< HEAD
 const InvestmentPage = lazy(() => import('../pages/InvestmentPage').then((m) => ({ default: m.InvestmentPage })));
+=======
+>>>>>>> origin/main
 const AboutPage = lazy(() => import('../pages/AboutPage').then((m) => ({ default: m.AboutPage })));
 const WatchCarePage = lazy(() => import('../pages/WatchCarePage').then((m) => ({ default: m.WatchCarePage })));
 const ContactPage = lazy(() => import('../pages/ContactPage').then((m) => ({ default: m.ContactPage })));
@@ -58,7 +61,10 @@ const prefetchStorefront = () => {
     import('../pages/ContactPage'),
     import('../pages/CraftsmanshipPage'),
     import('../pages/FaqPage'),
+<<<<<<< HEAD
     import('../pages/InvestmentPage'),
+=======
+>>>>>>> origin/main
     import('../pages/JournalArticlePage'),
     import('../pages/JournalPage'),
     import('../pages/NotFoundPage'),
@@ -118,7 +124,10 @@ export const AppRoutes: React.FC = () => {
             <Route path="/journal" element={<JournalPage />} />
             <Route path="/journal/:slug" element={<JournalArticlePage />} />
             <Route path="/about" element={<AboutPage />} />
+<<<<<<< HEAD
             <Route path="/investment" element={<InvestmentPage />} />
+=======
+>>>>>>> origin/main
             <Route path="/size-guide" element={<SizeGuidePage />} />
             <Route path="/watch-care" element={<WatchCarePage />} />
             <Route path="/contact" element={<ContactPage />} />

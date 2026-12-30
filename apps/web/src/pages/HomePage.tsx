@@ -6,7 +6,10 @@ import { CollectionsEditorial } from '../components/home/CollectionsEditorial';
 import { AnatomyOfPrecision } from '../components/home/AnatomyOfPrecision';
 import { MovementEngineering } from '../components/home/MovementEngineering';
 import { OccasionSection } from '../components/home/OccasionSection';
+<<<<<<< HEAD
 import { InvestmentOpportunity } from '../components/home/InvestmentOpportunity';
+=======
+>>>>>>> origin/main
 import { ProductCard } from '../components/product/ProductCard';
 import { Reveal } from '../components/common/Reveal';
 import { LiveWatch } from '../components/common/LiveWatch';
@@ -178,10 +181,14 @@ export const HomePage: React.FC = () => {
 
       <AtelierPromise />
 
+<<<<<<< HEAD
       {/* 10. Investment Opportunity */}
       <InvestmentOpportunity />
 
       {/* 11. The VK Gazette / Watch Journal */}
+=======
+      {/* 10. The VK Gazette / Watch Journal */}
+>>>>>>> origin/main
       <section className="py-24 bg-pure/60 border-t border-platinum">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-16 gap-6">
