@@ -36,10 +36,7 @@ export const routeTransitionVariants: Record<string, Variants> = {
   craftsmanship: fade(0, 16, 0.5),
   journal: fade(0, 12),
   about: fade(0, 10),
-<<<<<<< HEAD
   investment: fade(0, 10),
-=======
->>>>>>> origin/main
   sizeGuide: fade(0, 8),
   default: fade(0, 6, 0.35),
 };
@@ -61,10 +58,7 @@ export const getRouteTransitionKey = (pathname: string): string => {
   if (pathname === '/craftsmanship') return 'craftsmanship';
   if (pathname.startsWith('/journal')) return 'journal';
   if (pathname === '/about') return 'about';
-<<<<<<< HEAD
   if (pathname === '/investment') return 'investment';
-=======
->>>>>>> origin/main
   if (pathname === '/size-guide') return 'sizeGuide';
   return 'default';
 };
@@ -95,10 +89,7 @@ const ROUTE_LABELS: Record<string, string> = {
   craftsmanship: 'Craftsmanship',
   journal: 'The Gazette',
   about: 'Our Story',
-<<<<<<< HEAD
   investment: 'Investment Opportunity',
-=======
->>>>>>> origin/main
   sizeGuide: 'Size Guide',
   default: 'One Moment',
 };

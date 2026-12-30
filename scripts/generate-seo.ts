@@ -190,11 +190,7 @@ function buildSitemap(site: string, content: Content): { xml: string; count: num
     ),
     '',
     comment('5. BRAND AND CUSTOMER GUIDES'),
-<<<<<<< HEAD
     ...['/about', '/investment', '/craftsmanship', '/watch-finder', '/size-guide', '/watch-care', '/faq', '/contact'].map(
-=======
-    ...['/about', '/craftsmanship', '/watch-finder', '/size-guide', '/watch-care', '/faq', '/contact'].map(
->>>>>>> origin/main
       (p) => entry(p, '0.5', 'monthly')
     ),
     '',
